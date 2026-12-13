@@ -1,0 +1,249 @@
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 95px;
+}
+
+.arch-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+  background: #f5ecdf;
+  border-bottom: 1px solid #d8c6ad;
+  transition:
+    background 0.4s,
+    box-shadow 0.4s;
+}
+
+.arch-navbar.arch-scrolled {
+  background: #f5ecdfed;
+  backdrop-filter: blur(18px);
+  box-shadow: 0 5px 25px #58412a12;
+}
+
+.arch-nav-inner {
+  max-width: 1450px;
+  margin: auto;
+  min-height: 76px;
+  padding: 12px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Logo */
+
+.arch-logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: #33291f;
+  flex-shrink: 0;
+}
+
+.arch-logo strong {
+  font-family: Georgia, serif;
+  font-size: 35px;
+  font-weight: 600;
+  font-style: italic;
+  line-height: 1;
+  letter-spacing: -2px;
+}
+
+.arch-logo strong span {
+  color: #a48356;
+}
+
+.arch-logo small {
+  margin-top: 6px;
+  font-size: 7px;
+  letter-spacing: 2px;
+  color: #92795e;
+}
+
+/* Navigation links */
+
+.arch-nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.5vw, 38px);
+  background: transparent !important;
+}
+
+.arch-nav-links a {
+  position: relative;
+  padding: 10px 0;
+  color: #79664f;
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: color 0.3s;
+}
+
+.arch-nav-links a:hover,
+.arch-nav-links a.arch-active {
+  color: #33291f;
+}
+
+.arch-active-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #a48356;
+  border-radius: 3px;
+}
+
+/* Contact button */
+
+.arch-contact {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 12px 22px;
+  border-radius: 30px;
+  background: #33291f;
+  color: #fff4e3;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: 0.3s;
+}
+
+.arch-contact:hover {
+  background: #a48356;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px #33291f20;
+}
+
+.arch-menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: #33291f;
+  cursor: pointer;
+}
+
+/* Mobile navigation */
+
+.arch-mobile-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  padding: 20px 6% 30px;
+  background: #f5ecdf;
+  border-bottom: 1px solid #d8c6ad;
+  box-shadow: 0 15px 25px #33291f15;
+}
+
+.arch-mobile-menu a {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px 5px;
+  border-bottom: 1px solid #d8c6ad;
+  color: #33291f;
+  text-decoration: none;
+  font-size: 18px;
+}
+
+.arch-mobile-menu a span {
+  color: #a48356;
+  font-size: 11px;
+}
+
+.arch-mobile-menu a svg {
+  margin-left: auto;
+}
+
+.arch-mobile-menu a.arch-active {
+  color: #a48356;
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] .arch-navbar {
+  background: #1d202a;
+  border-color: #414653;
+}
+
+html[data-theme="dark"] .arch-navbar.arch-scrolled {
+  background: #1d202aed;
+}
+
+html[data-theme="dark"] .arch-logo,
+html[data-theme="dark"] .arch-menu-toggle {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .arch-logo small {
+  color: #c4ad90;
+}
+
+html[data-theme="dark"] .arch-nav-links a {
+  color: #c4ad90;
+}
+
+html[data-theme="dark"] .arch-nav-links a.arch-active {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .arch-contact {
+  background: #d6bb91;
+  color: #1d202a;
+}
+
+html[data-theme="dark"] .arch-mobile-menu {
+  background: #1d202a;
+  border-color: #414653;
+}
+
+html[data-theme="dark"] .arch-mobile-menu a {
+  color: #f4e8d5;
+  border-color: #414653;
+}
+
+/* Responsive */
+
+@media (max-width: 950px) {
+  .arch-nav-links,
+  .arch-contact {
+    display: none;
+  }
+
+  .arch-menu-toggle {
+    display: flex;
+    align-items: center;
+  }
+
+  .arch-mobile-menu {
+    display: block;
+  }
+
+  .arch-nav-inner {
+    min-height: 65px;
+    padding: 12px 6%;
+  }
+
+  .arch-logo strong {
+    font-size: 30px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .arch-navbar,
+  .arch-contact {
+    transition: none;
+  }
+}

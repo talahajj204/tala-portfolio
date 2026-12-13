@@ -1,0 +1,385 @@
+.hero {
+  position: relative;
+  min-height: 90vh;
+  padding: 65px 8% 30px;
+  background: radial-gradient(
+    ellipse at 75% 35%,
+    #f9f3e9,
+    #e8daca 85%
+  );
+  color: #171511;
+  overflow: hidden;
+}
+
+.hero3d-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  max-width: 1350px;
+  margin: auto;
+}
+
+.hero3d-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero3d-eyebrow {
+  font-size: 11px;
+  letter-spacing: 4px;
+  font-weight: 700;
+  color: #82715e;
+}
+
+.hero3d-content h1 {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(75px, 8vw, 130px);
+  line-height: 0.95;
+  letter-spacing: -7px;
+  font-weight: 800;
+  margin: 22px 0;
+}
+
+.hero3d-content h1 span {
+  color: #826447;
+}
+
+.hero3d-intro {
+  font-size: 25px;
+  font-weight: 700;
+  margin-bottom: 35px;
+}
+
+.hero3d-intro span {
+  font-size: 38px;
+  margin-left: 15px;
+  color: #826447;
+}
+
+/* Interactive 3D notebook */
+
+.notebook {
+  position: relative;
+  display: block;
+  width: min(340px, 90%);
+  height: 230px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  perspective: 1000px;
+  transform: rotate(-4deg);
+  transition: transform 0.4s ease;
+  margin: 15px 0 30px 15px;
+  isolation: isolate;
+}
+
+.notebook:hover {
+  transform: rotate(0deg) translateY(-5px);
+}
+
+.notebook-stand {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    #62452e,
+    #a78a63
+  );
+  border-radius: 5px 10px 12px 5px;
+  transform: skewY(-3deg) translate(-12px, 12px);
+  box-shadow: 15px 25px 35px #4a352b35;
+  z-index: -1;
+}
+
+.notebook-paper {
+  position: absolute;
+  inset: 0;
+  border-radius: 4px 4px 16px 8px;
+  background: #f7edda;
+  border: 1px solid #d7c5aa;
+  box-shadow: 2px 8px 12px #3c2b2520;
+}
+
+.paper-back-3 {
+  transform: translateY(24px) rotate(2deg);
+  background: #c7b69d;
+}
+
+.paper-back-2 {
+  transform: translateY(16px) rotate(1deg);
+  background: #e3d3b9;
+}
+
+.paper-back-1 {
+  transform: translateY(8px);
+  background: #eee0c9;
+}
+
+.notebook-active {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  transform-origin: top center;
+  backface-visibility: hidden;
+  background: linear-gradient(
+    145deg,
+    #fff9ec,
+    #eee1ca
+  );
+  z-index: 4;
+}
+
+.notebook-active strong {
+  font-size: clamp(27px, 3vw, 39px);
+  font-weight: 800;
+  line-height: 1.15;
+  color: #1b1814;
+}
+
+.notebook-underline {
+  width: 75px;
+  height: 5px;
+  border-radius: 50%;
+  background: #98724c;
+  transform: rotate(-5deg);
+  margin-top: 20px;
+}
+
+.notebook-rings {
+  position: absolute;
+  display: flex;
+  justify-content: space-around;
+  top: -15px;
+  left: 12px;
+  right: 12px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+.notebook-rings span {
+  width: 13px;
+  height: 30px;
+  border: 3px solid #98723f;
+  border-left-color: #d7b77d;
+  border-radius: 50%;
+  box-shadow: 2px 2px 3px #38271555;
+}
+
+.notebook-number {
+  position: absolute;
+  right: 15px;
+  bottom: 10px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  color: #927b60;
+  z-index: 6;
+}
+
+.hero3d-hint {
+  font-size: 12px;
+  color: #82715e;
+  margin: 40px 0 25px;
+}
+
+/* Buttons */
+
+.hero3d-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.hero3d-primary,
+.hero3d-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 25px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.hero3d-primary {
+  background: #171511;
+  color: #fff8ed;
+  border: 1px solid #171511;
+}
+
+.hero3d-secondary {
+  background: transparent;
+  color: #171511;
+  border: 1px solid #171511;
+}
+
+.hero3d-primary:hover,
+.hero3d-secondary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px #39291b20;
+}
+
+/* Architectural portrait */
+
+.hero3d-visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero3d-arch {
+  position: relative;
+  width: min(100%, 440px);
+  height: 540px;
+  border-radius: 230px 230px 8px 8px;
+  background: linear-gradient(
+    135deg,
+    #bba58b,
+    #e8daca
+  );
+  padding: 20px 20px 0;
+  box-shadow:
+    inset 15px 10px 35px #66503a35,
+    15px 20px 35px #66503a15;
+}
+
+.hero3d-portrait {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 220px 220px 0 0;
+  background: #c9b69e;
+}
+
+.hero3d-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 25%;
+  filter: grayscale(100%);
+}
+
+.hero3d-platform {
+  width: 105%;
+  max-width: 480px;
+  height: 45px;
+  background: linear-gradient(
+    #f5eadd,
+    #cdbba3
+  );
+  border-radius: 50% 50% 10px 10px / 20% 20% 5px 5px;
+  box-shadow: 0 20px 30px #4c392a25;
+  position: relative;
+  margin-top: -10px;
+}
+
+.hero3d-caption {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.hero3d-caption span {
+  display: block;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.hero3d-caption small {
+  display: block;
+  color: #82715e;
+  margin-top: 7px;
+}
+
+.hero3d-scroll {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: fit-content;
+  margin: 40px auto 0;
+  color: #82715e;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 45px 6% 25px;
+  }
+
+  .hero3d-layout {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .hero3d-content {
+    text-align: center;
+  }
+
+  .hero3d-content h1 {
+    letter-spacing: -4px;
+  }
+
+  .notebook {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero3d-buttons {
+    justify-content: center;
+  }
+
+  .hero3d-arch {
+    max-width: 350px;
+    height: 430px;
+  }
+
+  .hero3d-platform {
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero3d-content h1 {
+    font-size: 75px;
+  }
+
+  .notebook {
+    height: 200px;
+    max-width: 280px;
+  }
+
+  .hero3d-arch {
+    height: 380px;
+    max-width: 290px;
+  }
+
+  .hero3d-platform {
+    max-width: 310px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .notebook,
+  .hero3d-primary,
+  .hero3d-secondary {
+    transition: none;
+  }
+}
+
+.hero img {
+  filter: none !important;
+  opacity: 1 !important;
+  mix-blend-mode: normal !important;
+}
+

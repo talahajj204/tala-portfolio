@@ -1,0 +1,181 @@
+.portfolio-footer {
+  padding: 20px 6% 14px;
+  background: #faf6f0;
+  border-top: 1px solid #e8d8ce;
+}
+
+.footer-top {
+  max-width: 1150px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding-bottom: 15px;
+}
+
+.footer-logo {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 600;
+  color: #22212d;
+  text-decoration: none;
+}
+
+.footer-logo span {
+  color: #b96b4d;
+}
+
+.footer-brand p {
+  font-size: 12px;
+  color: #625c60;
+  margin-top: 5px;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-socials a,
+.footer-socials button {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #eadbd1;
+  border-radius: 50%;
+  background: #fffaf5;
+  color: #625c60;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.footer-socials a:hover,
+.footer-socials button:hover {
+  background: #b96b4d;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.footer-socials .back-to-top {
+  background: #f1c6ad;
+  color: #a45c40;
+}
+
+.footer-bottom {
+  max-width: 1150px;
+  margin: auto;
+  border-top: 1px solid #eadbd1;
+  padding-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.footer-bottom p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #8a7468;
+}
+
+.footer-bottom svg {
+  color: #b96b4d;
+  fill: #b96b4d;
+}
+
+@media (max-width: 600px) {
+  .footer-top {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Architectural Footer */
+
+.portfolio footer {
+  padding: 30px 7% 18px;
+  background: #33291f;
+  color: #f5e8d2;
+  border-top: 1px solid #a48356;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  gap: 20px;
+}
+
+.footer-logo {
+  color: #f5e8d2;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-style: italic;
+}
+
+.footer-logo span {
+  color: #d6bb91;
+}
+
+.footer-description,
+.footer-text,
+.footer-brand p {
+  color: #c4ad90;
+  font-size: 12px;
+}
+
+.portfolio footer a {
+  color: #d6bb91;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.portfolio footer a:hover {
+  color: #fff8ed;
+}
+
+.footer-socials a {
+  background: #493c2d;
+  border: 1px solid #79664f;
+  color: #d6bb91;
+  border-radius: 50%;
+}
+
+.footer-socials a:hover {
+  background: #d6bb91;
+  color: #33291f;
+}
+
+.footer-bottom {
+  border-top: 1px solid #62513e;
+  padding-top: 15px;
+  margin-top: 22px;
+  color: #c4ad90;
+  font-size: 11px;
+}
+
+html[data-theme="dark"] .portfolio footer {
+  background: #12151c;
+  border-color: #62594e;
+}
+
+@media (max-width: 650px) {
+  .portfolio footer {
+    padding: 25px 6% 15px;
+  }
+
+  .footer-container {
+    gap: 15px;
+  }
+}

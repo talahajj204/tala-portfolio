@@ -1,0 +1,32 @@
+.portfolio {
+  max-width: 1600px;
+  min-height: calc(100vh - 48px);
+  margin: 24px auto;
+  width: calc(100% - 48px);
+  border-radius: 35px;
+
+  background:
+    radial-gradient(
+      ellipse at top left,
+      #f5d6c3 0%,
+      transparent 40%
+    ),
+    radial-gradient(
+      ellipse at bottom right,
+      #f5ded2 0%,
+      transparent 40%
+    ),
+    #faf6f0;
+
+  border: 1px solid #ffffff;
+  box-shadow: 0 15px 50px #65432b12;
+}
+
+@media (max-width: 600px) {
+  .portfolio {
+    width: calc(100% - 16px);
+    margin: 8px auto;
+    border-radius: 22px;
+    min-height: calc(100vh - 16px);
+  }
+}

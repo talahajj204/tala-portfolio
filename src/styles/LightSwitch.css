@@ -1,0 +1,295 @@
+.light-switch {
+  position: absolute;
+  top: 0;
+  right: 5%;
+  width: 100px;
+  height: 200px;
+  z-index: 30;
+}
+
+.lamp-wire {
+  position: absolute;
+  top: 0;
+  left: 49px;
+  width: 2px;
+  height: 45px;
+  background: #8c7659;
+}
+
+.lamp-shade {
+  position: absolute;
+  top: 40px;
+  left: 5px;
+  width: 90px;
+  height: 45px;
+  border-radius: 60px 60px 5px 5px;
+  background: linear-gradient(
+    110deg,
+    #8e7047,
+    #d8bd8b,
+    #a4875d
+  );
+  box-shadow: 4px 6px 12px #0002;
+  z-index: 2;
+}
+
+.lamp-bulb {
+  position: absolute;
+  bottom: -5px;
+  left: 10px;
+  right: 10px;
+  height: 12px;
+  border-radius: 50%;
+  background: #fff2ba;
+  box-shadow: 0 12px 35px 10px #ffdf83;
+  transition: 0.6s;
+}
+
+.lamp-glow {
+  position: absolute;
+  top: 65px;
+  left: -100px;
+  width: 300px;
+  height: 260px;
+  background: radial-gradient(
+    ellipse at top,
+    #ffdf834d,
+    transparent 70%
+  );
+  pointer-events: none;
+  transition: opacity 0.6s;
+}
+
+.lamp-pull {
+  position: absolute;
+  top: 78px;
+  right: 10px;
+  width: 30px;
+  height: 85px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: none;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  z-index: 4;
+}
+
+.pull-string {
+  width: 2px;
+  height: 65px;
+  background: #a58b63;
+}
+
+.pull-handle {
+  width: 9px;
+  height: 18px;
+  border-radius: 5px;
+  background: linear-gradient(
+    90deg,
+    #987342,
+    #e0c28a,
+    #987342
+  );
+  box-shadow: 2px 3px 5px #0003;
+}
+
+.lamp-label {
+  position: absolute;
+  top: 175px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  font-size: 10px;
+  color: #927a5b;
+}
+
+.light-off .lamp-glow {
+  opacity: 0;
+}
+
+.light-off .lamp-bulb {
+  background: #514c43;
+  box-shadow: none;
+}
+
+/* Smooth theme transition */
+
+body,
+.portfolio,
+.portfolio section,
+.portfolio nav,
+.portfolio footer {
+  transition:
+    background-color 0.6s ease,
+    color 0.6s ease,
+    border-color 0.6s ease;
+}
+
+/* Dark mode */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  background: #151821;
+}
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] .portfolio {
+  background: #151821;
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .hero,
+html[data-theme="dark"] .doors-section {
+  background: radial-gradient(
+    ellipse at 75% 30%,
+    #303441,
+    #151821 85%
+  );
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .hero3d-content h1,
+html[data-theme="dark"] .doors-heading h2 {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .hero3d-eyebrow,
+html[data-theme="dark"] .hero3d-hint,
+html[data-theme="dark"] .hero3d-scroll,
+html[data-theme="dark"] .hero3d-caption small,
+html[data-theme="dark"] .doors-heading p,
+html[data-theme="dark"] .door-number,
+html[data-theme="dark"] .doors-footer-text {
+  color: #c4ad90;
+}
+
+html[data-theme="dark"] .hero3d-primary {
+  background: #d6bb91;
+  border-color: #d6bb91;
+  color: #151821;
+}
+
+html[data-theme="dark"] .hero3d-secondary,
+html[data-theme="dark"] .door-enter {
+  color: #e9d6b9;
+  border-color: #a68e6e;
+}
+
+html[data-theme="dark"] .hero3d-arch {
+  background: linear-gradient(
+    135deg,
+    #55505a,
+    #30313c
+  );
+}
+
+html[data-theme="dark"] .hero3d-platform {
+  background: linear-gradient(
+    #55505a,
+    #343640
+  );
+}
+
+html[data-theme="dark"] .door-frame {
+  border-color: #6c6258;
+  box-shadow:
+    0 0 0 4px #49454a,
+    0 0 0 8px #36353e,
+    12px 16px 25px #0005;
+}
+
+html[data-theme="dark"] .door-floor {
+  background: linear-gradient(
+    #625b54,
+    #39383e
+  );
+}
+
+html[data-theme="dark"] .doors-rug {
+  opacity: 0.35;
+}
+
+html[data-theme="dark"] .portfolio nav,
+html[data-theme="dark"] .portfolio footer,
+html[data-theme="dark"] .portfolio .navbar,
+html[data-theme="dark"] .about-section,
+html[data-theme="dark"] .experience-section,
+html[data-theme="dark"] .skills-section,
+html[data-theme="dark"] .contact-section {
+  background: #1d202a;
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .experience-card,
+html[data-theme="dark"] .skill-card,
+html[data-theme="dark"] .contact-form {
+  background: #292d39;
+  color: #f4e8d5;
+  border-color: #414653;
+}
+
+html[data-theme="dark"] .portfolio nav a,
+html[data-theme="dark"] .about-section h2,
+html[data-theme="dark"] .experience-section h2,
+html[data-theme="dark"] .skills-section h2,
+html[data-theme="dark"] .contact-section h2 {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .room-overlay {
+  background: #171a23;
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .room-navbar {
+  border-color: #494653;
+}
+
+html[data-theme="dark"] .room-navbar button {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .room-architecture {
+  background: radial-gradient(
+    ellipse at top,
+    #494238,
+    #222630 80%
+  );
+  border-color: #62594e;
+}
+
+html[data-theme="dark"] .room-title h1 {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .gallery-project {
+  background: #292d39;
+  border-color: #62594e;
+}
+
+html[data-theme="dark"] .gallery-details h2 {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .gallery-details p {
+  color: #c4ad90;
+}
+
+@media (max-width: 650px) {
+  .light-switch {
+    right: 0;
+    transform: scale(0.65);
+    transform-origin: top right;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio,
+  .portfolio section,
+  .lamp-glow,
+  .lamp-bulb {
+    transition: none;
+  }
+}

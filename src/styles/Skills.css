@@ -1,0 +1,358 @@
+.skills-section {
+  padding: 65px 6%;
+  border-top: 1px solid #e8d8ce;
+  background: #faf6f0;
+  scroll-margin-top: 85px;
+}
+
+.skills-heading {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.skills-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 15px;
+  background: #f7e2d6;
+  color: #b96b4d;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.skills-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(36px, 4.5vw, 58px);
+  font-weight: 500;
+  color: #22212d;
+  margin: 15px 0;
+}
+
+.skills-heading h2 span {
+  color: #b96b4d;
+  font-style: italic;
+}
+
+.skills-heading p {
+  color: #625c60;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.skill-card {
+  background: #fffaf5;
+  border: 1px solid #eadbd1;
+  border-radius: 20px;
+  padding: 22px;
+  box-shadow: 0 8px 20px #65432b08;
+  transition: box-shadow 0.3s;
+}
+
+.skill-card:hover {
+  box-shadow: 0 12px 25px #65432b15;
+}
+
+.skill-card-icon {
+  width: 45px;
+  height: 45px;
+  border-radius: 13px;
+  background: #f1c6ad;
+  color: #a45c40;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+.skill-card:nth-child(even) .skill-card-icon {
+  background: #dce1d2;
+  color: #667657;
+}
+
+.skill-card h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #22212d;
+  margin-bottom: 15px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.skill-tags span {
+  padding: 6px 11px;
+  border-radius: 20px;
+  background: #e6e9df;
+  color: #536347;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.skill-tags span:hover {
+  background: #849373;
+  color: white;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .skills-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .skills-section {
+    padding: 45px 5%;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skill-card {
+    padding: 18px;
+  }
+}
+
+/* Architectural Skills */
+
+.skills-section {
+  padding: 55px 7%;
+  background: linear-gradient(
+    145deg, #f8f1e6, #e9dcc9
+  );
+  border-top: 1px solid #d8c6ad;
+  color: #33291f;
+}
+
+.skills-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.skills-heading {
+  margin-bottom: 35px;
+  text-align: center;
+}
+
+.skills-heading h2 {
+  font-size: clamp(35px, 4.5vw, 58px);
+  color: #33291f;
+}
+
+.skills-heading h2 span {
+  color: #a48356;
+}
+
+.skills-heading p {
+  color: #8c755b;
+}
+
+.skills-badge {
+  background: transparent;
+  border: 1px solid #c8b293;
+  color: #927657;
+  letter-spacing: 2px;
+  font-size: 10px;
+}
+
+.skills-grid {
+  gap: 20px;
+}
+
+.skill-card,
+.skill-category,
+.skills-category {
+  background: #fff8ed;
+  border: 1px solid #d1b998;
+  border-radius: 10px;
+  padding: 22px;
+  box-shadow: 8px 12px 25px #70543b15;
+  transition:
+    transform 0.4s,
+    box-shadow 0.4s;
+}
+
+.skill-card:hover,
+.skill-category:hover,
+.skills-category:hover {
+  transform: translateY(-6px);
+  box-shadow: 10px 18px 30px #70543b25;
+}
+
+.skill-card h3,
+.skill-category h3,
+.skills-category h3 {
+  color: #443729;
+}
+
+.skill-icon,
+.category-icon {
+  background: #e8d4b6;
+  color: #927044;
+  border-radius: 10px;
+}
+
+.skill-item,
+.skill-tag {
+  background: #f2e7d6;
+  border: 1px solid #dfcbae;
+  color: #78654f;
+  border-radius: 7px;
+}
+
+.skill-item:hover,
+.skill-tag:hover {
+  background: #dfc7a4;
+  color: #443729;
+}
+
+.skill-progress {
+  background: #e4d5bf;
+  border-radius: 10px;
+}
+
+.skill-progress-fill {
+  background: linear-gradient(
+    90deg, #927044, #d6bb91
+  );
+  border-radius: 10px;
+}
+
+/* Dark Mode */
+
+html[data-theme="dark"] .skills-section {
+  background: linear-gradient(
+    145deg, #292d39, #191c25
+  );
+}
+
+html[data-theme="dark"] .skills-heading h2,
+html[data-theme="dark"] .skill-card h3,
+html[data-theme="dark"] .skill-category h3,
+html[data-theme="dark"] .skills-category h3 {
+  color: #f4e8d5;
+}
+
+html[data-theme="dark"] .skills-heading p {
+  color: #c4ad90;
+}
+
+html[data-theme="dark"] .skill-card,
+html[data-theme="dark"] .skill-category,
+html[data-theme="dark"] .skills-category {
+  background: #292d39;
+  border-color: #62594e;
+}
+
+html[data-theme="dark"] .skill-item,
+html[data-theme="dark"] .skill-tag {
+  background: #39383e;
+  border-color: #62594e;
+  color: #e9d6b9;
+}
+
+@media (max-width: 650px) {
+  .skills-section {
+    padding: 40px 6%;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .skill-card,
+  .skill-category,
+  .skills-category {
+    padding: 16px;
+  }
+}
+
+/* Professional Technology Tags */
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 9px;
+}
+
+.skill-tags .technology-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #d5c2a5;
+  background: #f7eee1;
+  color: #443729;
+  font-size: 12px;
+  font-weight: 500;
+  box-shadow: 0 3px 6px #70543b0a;
+  transition: all 0.25s ease;
+}
+
+.technology-logo {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+.skill-tags .technology-tag:hover {
+  background: #eee0ca;
+  border-color: #a48356;
+  color: #33291f;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 12px #a4835625;
+}
+
+/* Dark Mode */
+
+html[data-theme="dark"] .skill-tags .technology-tag {
+  background: #30333e;
+  border-color: #706354;
+  color: #f4e8d5;
+  box-shadow: 0 4px 10px #00000015;
+}
+
+html[data-theme="dark"] .skill-tags .technology-tag:hover {
+  background: #3b3b43;
+  border-color: #c4a477;
+  color: #fff4e4;
+  box-shadow: 0 5px 15px #a4835620;
+}
+
+/* Mobile */
+
+@media (max-width: 550px) {
+  .skill-tags {
+    gap: 7px;
+  }
+
+  .skill-tags .technology-tag {
+    padding: 8px 10px;
+    font-size: 11px;
+  }
+
+  .technology-logo {
+    width: 15px;
+    height: 15px;
+  }
+}
+
